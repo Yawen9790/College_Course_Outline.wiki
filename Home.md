@@ -1,7 +1,7 @@
 
-| Subject\Detail  | Full Name  | Study Time  | Status | Project Link  | Short Outline  |
-|-----------------|------------|-------------|--------|---------------|----------------|
-| APC100 | Applied Professional Communications | Fall 2017 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=APC100) |
+| Subject\Detail  | Full Name  | Study Time  | Status | Project Link  | Short Outline  | Project |
+|-----------------|------------|-------------|--------|---------------|----------------|---------|
+| APC100 | Applied Professional Communications | Fall 2017 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=APC100) | (plz check other repocitories)
 | ULI101 | Introduce to UNIX/Linux & Internet | Fall 2017 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=ULI101) |
 | HWD101 | PC Hardware I | Fall 2017 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=HWD101) |
 | EAP500 | Developmental Englsih | Fall 2017 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=EAP500) |
@@ -10,26 +10,26 @@
 | DBS201  | Introduce to Database Design & SQL  | Winter 2018  |  Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=DBS201) |
 | DCF255  | Data Communications Fundamental  | Winter 2018  |  Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=DCF255) |
 | EAC150  | College English  | Winter 2018  |  Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=EAC150) |
-| ECN501 | Introduce to EconomicesMicro | Winter 2018  |  Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=ECN501) |
+| ECN501[E] | Introduce to EconomicesMicro | Winter 2018  |  Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=ECN501) |
 | IPC144 | Introduce to Programming Using C | Winter 2018  |  Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=IPC144) |
-| SOC222 | 2000 Years of Globalization | Winter 2018  |  Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=SOC222) |
+| SOC222[E] | 2000 Years of Globalization | Winter 2018  |  Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=SOC222) |
 | | | | | | | 
 | OOP244 |  Object Oriented Programming | Summer 2018 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=OOP244) |
 | EAC397 | Bussiness Report Writing | Summer 2018 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=EAC397) |
 | WEB222 | Web Prgrammiong Principles |  Summer 2018 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=WEB222) |
 | DBS301 | Database Design II & SQL |  Summer 2018 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=DBS301) |
-| SYS366 | Reg. Using OO Models |  Summer 2018 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=SYS366) |
+| SYS366 | Requirements Gathering Using OO Models |  Summer 2018 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=SYS366) |
 | | | | | | |
 | WEB322 | Web Programming Tools & Framworks | Fall 2018 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=WEB322) |
 | SYS466 | Analysis And Design | Fall 2018 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=SYS466) |
 | OOP345 | Software Development Using c++ | Fall 2018 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=OOP244) |
-| CAN418 | Indigenous Studies | Fall 2018 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=CAN418) |
+| CAN418[E] | Indigenous Studies | Fall 2018 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=CAN418) |
 | WTP100 | Work Term Preparation | Fall 2018 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=WTP100) |
 | |
-| BDA400 | Introduction to Big Data | Winter 2019 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=BDA400) |
-| DSA555 | Data Structures | Winter 2019 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=DSA555) |
+| BDA400[P] | Introduction to Big Data | Winter 2019 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=BDA400) |
+| DSA555[P] | Data Structures | Winter 2019 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=DSA555) |
 | JAC444 | Introduction to Java C++ | Winter 2019 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=JAC444) |
-| DBA625 | Database Adaministration | Winter 2019 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=DBA625) |
+| DBA625[P] | Database Adaministration | Winter 2019 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=DBA625) |
 | WEB422 | Web Programming for Applications & Services | Winter 2019 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=WEB422) |
 | BCI433 | IBM Business Computing | Winter 2019 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=BCI433) |
 | |
@@ -37,5 +37,9 @@
 | Professional Option 5 |
 | Professional Option 6 |
 | Professional Option 7 |
-| PRJ566 | 
-| PRJ666 |
+| PRJ566 | Project Planning and Management |
+| PRJ666 | Project Planning and Management |
+
+
+E: Elective Courses
+P: Professional Option Courses
