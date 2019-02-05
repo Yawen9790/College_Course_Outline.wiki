@@ -41,7 +41,7 @@
 | PRJ666 | Project Planning and Management |
 
 
- E: Elective Course   
- P: Professional Option Courses. 
- NCP: Not Computer Project. 
- NDM: No Demo. 
+ E: Elective Course.   
+ P: Professional Option Courses.    
+ NCP: Not Computer Project.    
+ NDM: No Demo.    
