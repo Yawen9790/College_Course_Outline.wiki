@@ -1,6 +1,6 @@
 
-| Subject\Detail  | Full Name  | Study Time  | Status | Project Link  | Project |
-|-----------------|------------|-------------|--------|---------------|---------|
+| Subject\Detail  | Full Name  | Study Time  | Status | Outline  | Project Link |
+|---------------|------------|-------------|--------|---------------|---------|
 | APC100 | Applied Professional Communications | Fall 2017 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=APC100) | NCP
 | ULI101 | Introduce to UNIX/Linux & Internet | Fall 2017 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=ULI101) | NDM
 | HWD101 | PC Hardware I | Fall 2017 | Taken | [Click Here](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=HWD101) | [Raspberry Pi Project]()
