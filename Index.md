@@ -3,7 +3,7 @@
 |----------|-------------|-----------------------|----------|---------------------------|
 | APC100 | [Applied Professional Communications](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=APC100)| Fall 2017 | Taken | NCP
 | ULI101 | [Introduce to UNIX/Linux & Internet](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=ULI101)  | Fall 2017 | Taken | NDM
-| HWD101 | [PC Hardware I](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=HWD101)   | Fall 2017 | Taken | [Raspberry Pi Project]()
+| HWD101 | [PC Hardware I](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=HWD101)   | Fall 2017 | Taken | [Raspberry Pi Project](https://github.com/Yawen9790/Other-Self-Projects)
 | EAP500 | [Developmental English](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=EAP500)  | Fall 2017 | Taken | NCP
 | IOS101 | [Introduce to Operating Systems](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=IOS101) | Fall 2017 | Taken | NDM
 | | | | | | |
