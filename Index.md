@@ -1,5 +1,5 @@
 
-| Subject  | Full Name & Outline（Click) | Date  | Status | Project Link |
+| Subject  | Full Name & Outline | Date  | Status | Project Link |
 |----------|-------------|-----------------------|----------|---------------------------|
 | APC100 | [Applied Professional Communications](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=APC100)| Fall 2017 | Taken | NCP
 | ULI101 | [Introduce to UNIX/Linux & Internet](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=ULI101)  | Fall 2017 | Taken | NDM
