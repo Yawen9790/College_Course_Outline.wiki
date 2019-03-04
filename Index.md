@@ -1,5 +1,5 @@
 
-| Subject  |  Full Name & Outline（Click) | Date  | Status | Project Link |
+``| Subject  | Full Name & Outline（Click) | Date  | Status | Project Link |
 |----------|-------------|-----------------------|----------|---------------------------|
 | APC100 | [Applied Professional Communications](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=APC100)| Fall 2017 | Taken | NCP
 | ULI101 | [Introduce to UNIX/Linux & Internet](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=ULI101)  | Fall 2017 | Taken | NDM
@@ -20,7 +20,7 @@
 | DBS301 | [Database Design II & SQL](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=DBS301)  |  Summer 2018 | Taken | NDM
 | SYS366 | [Requirements Gathering Using OO Models ](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=SYS366)  |  Summer 2018 | Taken | [Case Analysis]()
 | | | | | | |
-| WEB322 | [Web Programming Tools & Frameworks](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=WEB322 | Fall 2018 | Taken |  [Websites for Employees]()
+| WEB322 | [Web Programming Tools & Frameworks](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=WEB322) | Fall 2018 | Taken |  [Websites for Employees]()
 | SYS466 | [Analysis And Design](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=SYS466)  | Fall 2018 | Taken | [Case Analysis]()
 | OOP345 | [Software Development Using C++](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=OOP244)  | Fall 2018 | Taken | [Assembline Line]()
 | CAN418[E] | [Indigenous Studies](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=CAN418) | Fall 2018 | Taken | NCP
