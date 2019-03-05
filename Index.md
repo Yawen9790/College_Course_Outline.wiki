@@ -26,12 +26,12 @@
 | CAN418[E] | [Indigenous Studies](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=CAN418) | Fall 2018 | Taken | NCP
 | WTP100 | [Work Term Preparation](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=WTP100) | Fall 2018 | Taken | NCP
 | |
-| BDA400[P] | [Introduction to Big Data](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=BDA400)  | Winter 2019 | Taken | |
-| DSA555[P] | [Data Structures and Aglorithm](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=DSA555)  | Winter 2019 | Taken | |
-| JAC444 | [Introduction to Java C++](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=JAC444)  | Winter 2019 | Taken | 
-| DBA625[P] | [Database Administration](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=DBA625)  | Winter 2019 | Taken | |
-| WEB422 | [Web Programming for Applications & Services](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=WEB422)  | Winter 2019 | Taken ||
-| BCI433 | [IBM Business Computing](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=BCI433) | Winter 2019 | Taken | |
+| BDA400[P] | [Introduction to Big Data](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=BDA400)  | Winter 2019 | Taking | |
+| DSA555[P] | [Data Structures and Aglorithm](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=DSA555)  | Winter 2019 | Taking | |
+| JAC444 | [Introduction to Java C++](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=JAC444)  | Winter 2019 | Taking | 
+| DBA625[P] | [Database Administration](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=DBA625)  | Winter 2019 | Taking | |
+| WEB422 | [Web Programming for Applications & Services](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=WEB422)  | Winter 2019 | Taking ||
+| BCI433 | [IBM Business Computing](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=BCI433) | Winter 2019 | Taking | |
 | |
 | Professional Option 4 |
 | Professional Option 5 |
