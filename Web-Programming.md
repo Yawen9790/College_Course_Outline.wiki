@@ -1,6 +1,12 @@
 #### Website designed
 
+## jQuery & SASS:
+https://github.com/Yawen9790/January-2019-April-2019/tree/Web-Programming-for-Applications-%26-Services/Assignment2
+
+## Knockout:
+https://github.com/Yawen9790/January-2019-April-2019/tree/Web-Programming-for-Applications-%26-Services/Assignment3
+
 ## React:
-https://yawen-web-practice.herokuapp.com
+https://github.com/Yawen9790/January-2019-April-2019/tree/Web-Programming-for-Applications-%26-Services/a4
 
 ## Angular:
