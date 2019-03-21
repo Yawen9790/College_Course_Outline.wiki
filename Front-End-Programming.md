@@ -24,6 +24,6 @@
 
 *  Online Demo (Please use Safari or Firedox to Browse)
 
-   https://yawen-web-practice.herokuapp.com
+   https://yawen-web.herokuapp.com
 
 ## Angular:
