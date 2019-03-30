@@ -2,11 +2,11 @@
 ***
 Please click the panel on the right side to redirect to demo,
 
-The link in **Projects** points to the row code and project description,
+* The link in **Projects** points to the row code and project description,
  
-The link in **Notes** contains partial note I made while studying; leave commands or argus if you have any question,
+* **Notes** contains partial note I made while studying; leave commands or argus if you have any question,
 
-**Block Link** will bring you to my personal blog,
+* **Block Link** will bring you to my personal blog,
 
 Thanks for your visiting : )
 
