@@ -1,8 +1,19 @@
+### Welcome
+***
+Please click the panel on the right side to redirect to demo,
+
+The link in **Projects** points to the row code and project description,
+ 
+The link in **Notes** contains partial note I made while studying; leave commands or argus if you have any question,
+
+**Block Link** will bring you to my personal blog,
+
+Thanks for your visiting : )
 
 ### Projects
 ***
 
-* [Raspberry Pi Project]()
+* [Raspberry Pi Project](https://github.com/Yawen9790/Other-Self-Projects)
 * [Database Structure ]()
 * [Temperature]()
 * [Aid Management]()
