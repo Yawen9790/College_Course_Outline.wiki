@@ -30,7 +30,7 @@
 | DSA555[P] | [Data Structures and Aglorithm](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=DSA555)  | Winter 2019 | Taking | |
 | JAC444 | [Introduction to Java C++](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=JAC444)  | Winter 2019 | Taking | 
 | DBA625[P] | [Database Administration](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=DBA625)  | Winter 2019 | Taking | |
-| WEB422 | [Web Programming for Applications & Services](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=WEB422)  | Winter 2019 | Taking | [Web Pages](https://yawen-web.herokuapp.com)|
+| WEB422 | [Web Programming for Applications & Services](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=WEB422)  | Winter 2019 | Taking | [Web Pages](https://github.com/Yawen9790/College_Course_Outline/wiki/Front-End-Programming)|
 | BCI433 | [IBM Business Computing](https://apps.senecacollege.ca/ssos/findOutline.do?isLoggedIn=&subjectOrAndTitle=BCI433) | Winter 2019 | Taking | |
 | |
 | Professional Option 4 |
