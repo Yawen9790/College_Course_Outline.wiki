@@ -27,7 +27,7 @@ Thanks for your visiting : )
 
 * [Linux/Unix Scripts]()
 * [Windows cmd]()
-* [IBM Scripts]()
+* [IBM Scripts](https://blog.csdn.net/yawen9790/article/category/8859404)
 * [Oracle 11g](https://blog.csdn.net/yawen9790/article/category/8849601)
 * [Oracle 12c](https://blog.csdn.net/yawen9790/article/category/8849601)
 * [C++]()
